@@ -1,0 +1,208 @@
+{
+  "rdc_version": "1.0.0",
+  "config_name": "paper",
+  "config_source": "configs\\paper.toml",
+  "config": {
+    "name": "paper",
+    "description": "Full protocol of the paper: N=20, F=2, tau in {0,2,5,10,20}, 3 schedules, 4 attacks, 10 seeds.",
+    "grid": {
+      "enabled": true,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "taus": [
+        0,
+        2,
+        5,
+        10,
+        20
+      ],
+      "schedules": [
+        "random",
+        "fixed",
+        "adversarial"
+      ],
+      "attacks": [
+        "constant",
+        "oscillating",
+        "replay",
+        "polarize"
+      ],
+      "max_steps": 40000
+    },
+    "ablation": {
+      "enabled": true,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "taus": [
+        5
+      ],
+      "schedules": [
+        "random",
+        "adversarial"
+      ],
+      "attacks": [
+        "constant",
+        "oscillating",
+        "replay",
+        "polarize"
+      ],
+      "max_steps": 40000,
+      "f_hats": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "scalability": {
+      "enabled": true,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "taus": [
+        0,
+        5
+      ],
+      "schedules": [
+        "adversarial"
+      ],
+      "attacks": [
+        "replay"
+      ],
+      "max_steps": 40000,
+      "ns": [
+        20,
+        40,
+        80,
+        160
+      ]
+    },
+    "counterexample": {
+      "enabled": true,
+      "seeds": [],
+      "taus": [
+        0,
+        1,
+        2,
+        5
+      ],
+      "schedules": [
+        "random",
+        "fixed",
+        "adversarial"
+      ],
+      "attacks": [
+        "polarize",
+        "oscillating",
+        "replay"
+      ],
+      "max_steps": 5000,
+      "clique_size": 5,
+      "delay_seed": 3,
+      "initial_a": 10.0,
+      "initial_b": 0.0,
+      "check_robustness": true
+    },
+    "trajectories": {
+      "enabled": true,
+      "seeds": [
+        0
+      ],
+      "taus": [
+        0,
+        2,
+        5,
+        10,
+        20
+      ],
+      "schedules": [
+        "adversarial",
+        "random"
+      ],
+      "attacks": [
+        "replay"
+      ],
+      "max_steps": 20000,
+      "points": 120
+    },
+    "certification": {
+      "enabled": true,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "source_path": "configs\\paper.toml",
+    "global": {
+      "f": 2,
+      "n": 20,
+      "base_radius": 0.35,
+      "reference_n": 20,
+      "tol": 1e-06,
+      "eps": 0.001,
+      "adv_hi": 20.0,
+      "adv_lo": -10.0,
+      "workers": 0
+    }
+  },
+  "families": [
+    "certification",
+    "grid",
+    "ablation",
+    "scalability",
+    "counterexample",
+    "trajectories"
+  ],
+  "counts": {
+    "certification": 10,
+    "grid": 600,
+    "ablation": 320,
+    "scalability": 40,
+    "counterexample": 36,
+    "trajectories": 10
+  },
+  "timings_seconds": {
+    "certification": 40.574947357177734,
+    "instance_runs": 325.799852848053,
+    "counterexample": 1.8289415836334229,
+    "trajectories": 5.180109024047852
+  },
+  "total_seconds": 373.3904845714569,
+  "workers": 14,
+  "python": "3.15.1 (tags/v3.15.1:c37e74c, Oct 21 2026, 06:24:08) [MSC v.1951 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 181 Stepping 0, GenuineIntel",
+  "finished_utc": "2026-11-05T04:51:56+00:00"
+}

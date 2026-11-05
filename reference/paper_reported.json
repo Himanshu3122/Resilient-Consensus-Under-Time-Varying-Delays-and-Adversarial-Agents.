@@ -1,0 +1,41 @@
+{
+  "_source": "Values transcribed from the paper (paper/main.tex): Table III (convergence time), Table IV and Sec. VII-C (rates), Sec. VII-B (medians), Table V (counterexample), Table VI (ablation), Table VII (scalability), Sec. VII-A (safety). These are REPORTED values, not local results. Table III cells are [mean, std]; Table V cells are [min, max] over oscillating and polarizing hubs, null = never converged (D(k) = 10 for 5,000 steps).",
+  "table_main": {
+    "constant|random|0": [33, 27], "constant|random|2": [55, 49], "constant|random|5": [89, 78], "constant|random|10": [154, 135], "constant|random|20": [276, 231],
+    "constant|fixed|0": [33, 27], "constant|fixed|2": [98, 67], "constant|fixed|5": [378, 72], "constant|fixed|10": [1606, 286], "constant|fixed|20": [8593, 2479],
+    "constant|adversarial|0": [33, 27], "constant|adversarial|2": [96, 72], "constant|adversarial|5": [193, 135], "constant|adversarial|10": [351, 239], "constant|adversarial|20": [666, 449],
+    "oscillating|random|0": [29, 17], "oscillating|random|2": [50, 25], "oscillating|random|5": [83, 38], "oscillating|random|10": [136, 63], "oscillating|random|20": [246, 113],
+    "oscillating|fixed|0": [29, 17], "oscillating|fixed|2": [86, 28], "oscillating|fixed|5": [374, 38], "oscillating|fixed|10": [1611, 375], "oscillating|fixed|20": [9300, 2373],
+    "oscillating|adversarial|0": [29, 17], "oscillating|adversarial|2": [232, 286], "oscillating|adversarial|5": [459, 547], "oscillating|adversarial|10": [829, 979], "oscillating|adversarial|20": [1569, 1842],
+    "polarize|random|0": [30, 16], "polarize|random|2": [50, 25], "polarize|random|5": [79, 36], "polarize|random|10": [131, 59], "polarize|random|20": [231, 108],
+    "polarize|fixed|0": [30, 16], "polarize|fixed|2": [86, 28], "polarize|fixed|5": [371, 38], "polarize|fixed|10": [1590, 383], "polarize|fixed|20": [9227, 2457],
+    "polarize|adversarial|0": [30, 16], "polarize|adversarial|2": [224, 274], "polarize|adversarial|5": [446, 536], "polarize|adversarial|10": [812, 966], "polarize|adversarial|20": [1537, 1822],
+    "replay|random|0": [80, 102], "replay|random|2": [147, 185], "replay|random|5": [251, 305], "replay|random|10": [398, 492], "replay|random|20": [750, 893],
+    "replay|fixed|0": [80, 102], "replay|fixed|2": [193, 214], "replay|fixed|5": [408, 394], "replay|fixed|10": [1100, 580], "replay|fixed|20": [4610, 1590],
+    "replay|adversarial|0": [80, 102], "replay|adversarial|2": [209, 223], "replay|adversarial|5": [414, 435], "replay|adversarial|10": [750, 782], "replay|adversarial|20": [1420, 1474]
+  },
+  "rates": {
+    "random": {"rho": {"0": 0.777, "2": 0.855, "5": 0.910, "10": 0.944, "20": 0.968}, "beta": [0.68, 0.05], "r2": 0.51},
+    "adversarial": {"rho": {"0": 0.777, "2": 0.934, "5": 0.965, "10": 0.980, "20": 0.990}, "beta": [1.02, 0.05], "r2": 0.66},
+    "fixed": {"rho": {"0": 0.777, "2": 0.920, "5": 0.984, "10": 0.997, "20": 0.9995}, "beta": [1.99, 0.04], "r2": 0.92}
+  },
+  "median_t_conv": {"random|0": 28, "random|20": 228, "adversarial|20": 878, "fixed|20": 8802},
+  "safety": [0, 600],
+  "ablation": {"0": [40, 159096, 10.98], "1": [51, 222127, 10.8], "2": [80, 0, 0.0], "3": [69, 0, 0.0]},
+  "scalability": {
+    "20": {"edges": 91, "tau0": [115, 142], "tau5": [523, 580]},
+    "40": {"edges": 195, "tau0": [162, 86], "tau5": [909, 455]},
+    "80": {"edges": 402, "tau0": [354, 122], "tau5": [2294, 677]},
+    "160": {"edges": 830, "tau0": [727, 361], "tau5": [5143, 2916]}
+  },
+  "counterexample_malicious": {
+    "random|0": [28, 28], "random|1": [22, 22], "random|2": [32, 33], "random|5": [48, 52],
+    "fixed|0": [28, 28], "fixed|1": [60, 60], "fixed|2": [51, 55], "fixed|5": [474, 552],
+    "adversarial|0": [28, 28], "adversarial|1": null, "adversarial|2": null, "adversarial|5": null
+  },
+  "counterexample_byzantine": {
+    "random|0": null, "random|1": null, "random|2": null, "random|5": null,
+    "fixed|0": null, "fixed|1": null, "fixed|2": null, "fixed|5": null,
+    "adversarial|0": null, "adversarial|1": null, "adversarial|2": null, "adversarial|5": null
+  }
+}

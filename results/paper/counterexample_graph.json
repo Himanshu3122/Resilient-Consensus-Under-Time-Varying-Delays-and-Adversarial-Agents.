@@ -1,0 +1,9 @@
+{
+  "n": 12,
+  "nedges": 51,
+  "F": 2,
+  "rs_3_3": true,
+  "r4": true,
+  "r5": false,
+  "r3_after_removing_hubs": false
+}
