@@ -1,0 +1,1294 @@
+{
+ "_provenance": "Subset of sim/results.json produced by the original research code (sim/run_all.py, Python 3.15.1) that generated the paper results. Used to check that the rdc package reproduces those runs exactly.",
+ "instance_runs": [
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 107,
+    "viol": 0,
+    "rate": 0.9365590261391175,
+    "excursion": 0.0,
+    "D_final": 9.796692399532958e-07,
+    "steps": 212
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.9031809252134683,
+    "excursion": 0.0,
+    "D_final": 9.199267703152714e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "random",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 366,
+    "viol": 0,
+    "rate": 0.9797938556191671,
+    "excursion": 0.0,
+    "D_final": 9.833305858464314e-07,
+    "steps": 705
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.903200203872667,
+    "excursion": 0.0,
+    "D_final": 9.312332904798382e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 107,
+    "viol": 0,
+    "rate": 0.9365590261391175,
+    "excursion": 0.0,
+    "D_final": 9.796692399532958e-07,
+    "steps": 212
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.9031809252134683,
+    "excursion": 0.0,
+    "D_final": 9.199267703152714e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 366,
+    "viol": 0,
+    "rate": 0.9797938556191671,
+    "excursion": 0.0,
+    "D_final": 9.833305858464314e-07,
+    "steps": 705
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.903200203872667,
+    "excursion": 0.0,
+    "D_final": 9.312332904798382e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 107,
+    "viol": 0,
+    "rate": 0.9365590261391175,
+    "excursion": 0.0,
+    "D_final": 9.796692399532958e-07,
+    "steps": 212
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.9031809252134683,
+    "excursion": 0.0,
+    "D_final": 9.199267703152714e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 366,
+    "viol": 0,
+    "rate": 0.9797938556191671,
+    "excursion": 0.0,
+    "D_final": 9.833305858464314e-07,
+    "steps": 705
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 71,
+    "viol": 0,
+    "rate": 0.903200203872667,
+    "excursion": 0.0,
+    "D_final": 9.312332904798382e-07,
+    "steps": 139
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 191,
+    "viol": 0,
+    "rate": 0.9640284626058914,
+    "excursion": 0.0,
+    "D_final": 9.9951517373853e-07,
+    "steps": 378
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 113,
+    "viol": 0,
+    "rate": 0.9348463244646004,
+    "excursion": 0.0,
+    "D_final": 9.715889275341283e-07,
+    "steps": 213
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "random",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 654,
+    "viol": 0,
+    "rate": 0.9882893706756715,
+    "excursion": 0.0,
+    "D_final": 9.937641243240591e-07,
+    "steps": 1241
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 110,
+    "viol": 0,
+    "rate": 0.9337917193002673,
+    "excursion": 0.0,
+    "D_final": 9.623076735465474e-07,
+    "steps": 210
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 288,
+    "viol": 0,
+    "rate": 0.9757762231597986,
+    "excursion": 0.0,
+    "D_final": 9.892832739666346e-07,
+    "steps": 570
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 161,
+    "viol": 0,
+    "rate": 0.9552451148750343,
+    "excursion": 0.0,
+    "D_final": 9.446260023082687e-07,
+    "steps": 313
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 761,
+    "viol": 0,
+    "rate": 0.989902750769615,
+    "excursion": 0.0,
+    "D_final": 9.9185258140011e-07,
+    "steps": 1442
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 161,
+    "viol": 0,
+    "rate": 0.9552451390263079,
+    "excursion": 0.0,
+    "D_final": 9.423315292522716e-07,
+    "steps": 313
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 295,
+    "viol": 0,
+    "rate": 0.9720381531544658,
+    "excursion": 0.0,
+    "D_final": 9.902120350346877e-07,
+    "steps": 538
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 0,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 795,
+    "viol": 0,
+    "rate": 0.9895860618009376,
+    "excursion": 0.0,
+    "D_final": 9.946256245285667e-07,
+    "steps": 1455
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 23,
+    "viol": 0,
+    "rate": 0.6922877315574232,
+    "excursion": 0.0,
+    "D_final": 8.868803407224846e-07,
+    "steps": 42
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225755165400652,
+    "excursion": 0.0,
+    "D_final": 9.883544027644575e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "random",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 80,
+    "viol": 0,
+    "rate": 0.9058871636058546,
+    "excursion": 0.0,
+    "D_final": 9.843499766404307e-07,
+    "steps": 150
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225670877834463,
+    "excursion": 0.0,
+    "D_final": 9.935710458819358e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 23,
+    "viol": 0,
+    "rate": 0.6922877315574232,
+    "excursion": 0.0,
+    "D_final": 8.868803407224846e-07,
+    "steps": 42
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225755165400652,
+    "excursion": 0.0,
+    "D_final": 9.883544027644575e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 80,
+    "viol": 0,
+    "rate": 0.9058871636058546,
+    "excursion": 0.0,
+    "D_final": 9.843499766404307e-07,
+    "steps": 150
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225670877834463,
+    "excursion": 0.0,
+    "D_final": 9.935710458819358e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 23,
+    "viol": 0,
+    "rate": 0.6922877315574232,
+    "excursion": 0.0,
+    "D_final": 8.868803407224846e-07,
+    "steps": 42
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225755165400652,
+    "excursion": 0.0,
+    "D_final": 9.883544027644575e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 80,
+    "viol": 0,
+    "rate": 0.9058871636058546,
+    "excursion": 0.0,
+    "D_final": 9.843499766404307e-07,
+    "steps": 150
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 40,
+    "viol": 0,
+    "rate": 0.8225670877834463,
+    "excursion": 0.0,
+    "D_final": 9.935710458819358e-07,
+    "steps": 75
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 41,
+    "viol": 0,
+    "rate": 0.8037554318539868,
+    "excursion": 0.0,
+    "D_final": 8.996578229059082e-07,
+    "steps": 73
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 65,
+    "viol": 0,
+    "rate": 0.8793869929327349,
+    "excursion": 0.0,
+    "D_final": 9.957893940537588e-07,
+    "steps": 118
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "random",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 131,
+    "viol": 0,
+    "rate": 0.9399319326719832,
+    "excursion": 0.0,
+    "D_final": 9.829800484695284e-07,
+    "steps": 242
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 64,
+    "viol": 0,
+    "rate": 0.8773947501909151,
+    "excursion": 0.0,
+    "D_final": 9.294242850899082e-07,
+    "steps": 116
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 66,
+    "viol": 0,
+    "rate": 0.9003605600802015,
+    "excursion": 0.0,
+    "D_final": 9.888001191171725e-07,
+    "steps": 134
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 93,
+    "viol": 0,
+    "rate": 0.9166946044667883,
+    "excursion": 0.0,
+    "D_final": 9.453712106477496e-07,
+    "steps": 172
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 186,
+    "viol": 0,
+    "rate": 0.9581522778825222,
+    "excursion": 0.0,
+    "D_final": 9.685392639013912e-07,
+    "steps": 348
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "fixed",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 93,
+    "viol": 0,
+    "rate": 0.9166844509492365,
+    "excursion": 0.0,
+    "D_final": 9.518650667672546e-07,
+    "steps": 172
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 63,
+    "viol": 0,
+    "rate": 0.8567733796635615,
+    "excursion": 0.0,
+    "D_final": 8.816560352897795e-07,
+    "steps": 108
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 199,
+    "viol": 0,
+    "rate": 0.9580505610927597,
+    "excursion": 0.0,
+    "D_final": 9.705443924090673e-07,
+    "steps": 360
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "replay",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 183,
+    "viol": 0,
+    "rate": 0.9546060825324962,
+    "excursion": 0.0,
+    "D_final": 9.973955794606582e-07,
+    "steps": 331
+   }
+  },
+  {
+   "kind": "grid",
+   "n": 20,
+   "seed": 1,
+   "tau": 2,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 193,
+    "viol": 0,
+    "rate": 0.9575331073640773,
+    "excursion": 0.0,
+    "D_final": 9.713992588089582e-07,
+    "steps": 352
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 0,
+   "expected": {
+    "t_conv": 282,
+    "viol": 440,
+    "rate": 0.9680541699361196,
+    "excursion": 10.092916296939475,
+    "D_final": 9.78633561743436e-07,
+    "steps": 495
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 0,
+   "expected": {
+    "t_conv": 75,
+    "viol": 0,
+    "rate": 0.903106945113895,
+    "excursion": 0.0,
+    "D_final": 8.740196486556329e-07,
+    "steps": 144
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 0,
+   "expected": {
+    "t_conv": 313,
+    "viol": 537,
+    "rate": 0.9699422873418453,
+    "excursion": 10.092916794910511,
+    "D_final": 9.972140091463189e-07,
+    "steps": 539
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "Fhat": 0,
+   "expected": {
+    "t_conv": 258,
+    "viol": 0,
+    "rate": 0.9650198258912605,
+    "excursion": 0.0,
+    "D_final": 9.959674631687676e-07,
+    "steps": 451
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 1,
+   "expected": {
+    "t_conv": 605,
+    "viol": 938,
+    "rate": 0.9855890558063782,
+    "excursion": 10.092915630322182,
+    "D_final": 9.701386325389194e-07,
+    "steps": 1082
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 1,
+   "expected": {
+    "t_conv": 104,
+    "viol": 0,
+    "rate": 0.9312568359798078,
+    "excursion": 0.0,
+    "D_final": 9.260168418734338e-07,
+    "steps": 202
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 1,
+   "expected": {
+    "t_conv": 610,
+    "viol": 1055,
+    "rate": 0.9847496096883993,
+    "excursion": 10.092916744040785,
+    "D_final": 9.940227450044858e-07,
+    "steps": 1059
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "Fhat": 1,
+   "expected": {
+    "t_conv": 498,
+    "viol": 0,
+    "rate": 0.9821887689325209,
+    "excursion": 0.0,
+    "D_final": 9.924761039670216e-07,
+    "steps": 882
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 306,
+    "viol": 0,
+    "rate": 0.9778159614054737,
+    "excursion": 0.0,
+    "D_final": 9.85721695379027e-07,
+    "steps": 614
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 178,
+    "viol": 0,
+    "rate": 0.9590083937356437,
+    "excursion": 0.0,
+    "D_final": 9.593134882024401e-07,
+    "steps": 340
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 170,
+    "viol": 0,
+    "rate": 0.9579986700487336,
+    "excursion": 0.0,
+    "D_final": 9.783354357750795e-07,
+    "steps": 331
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "adversarial",
+   "attack": "constant",
+   "Fhat": 2,
+   "expected": {
+    "t_conv": 561,
+    "viol": 0,
+    "rate": 0.9847850846136003,
+    "excursion": 0.0,
+    "D_final": 9.890972050285995e-07,
+    "steps": 1012
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "oscillating",
+   "Fhat": 3,
+   "expected": {
+    "t_conv": 370,
+    "viol": 0,
+    "rate": 0.9809327560432183,
+    "excursion": 0.0,
+    "D_final": 9.616524492273015e-07,
+    "steps": 734
+   }
+  },
+  {
+   "kind": "ablation",
+   "n": 20,
+   "seed": 0,
+   "tau": 5,
+   "delay": "random",
+   "attack": "polarize",
+   "Fhat": 3,
+   "expected": {
+    "t_conv": 370,
+    "viol": 0,
+    "rate": 0.9808449932949478,
+    "excursion": 0.0,
+    "D_final": 9.901836541814646e-07,
+    "steps": 731
+   }
+  }
+ ],
+ "counterexample_runs": [
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "random",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142911484,
+    "excursion": 0.0,
+    "D_final": 9.679530386108581e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "random",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142785016,
+    "excursion": 0.0,
+    "D_final": 9.679530377226797e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "random",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142911484,
+    "excursion": 0.0,
+    "D_final": 9.679530386108581e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142785016,
+    "excursion": 0.0,
+    "D_final": 9.679530377226797e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "fixed",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142911484,
+    "excursion": 0.0,
+    "D_final": 9.679530386108581e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": 28,
+    "viol": 0,
+    "rate": 0.7142857142785016,
+    "excursion": 0.0,
+    "D_final": 9.679530377226797e-07,
+    "steps": 48
+   }
+  },
+  {
+   "a": 5,
+   "tau": 0,
+   "delay": "adversarial",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "random",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": 22,
+    "viol": 0,
+    "rate": 0.5926756144308868,
+    "excursion": 0.0,
+    "D_final": 7.220940494434558e-07,
+    "steps": 35
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "random",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": 22,
+    "viol": 0,
+    "rate": 0.5810338296471732,
+    "excursion": 0.0,
+    "D_final": 9.058864476330086e-07,
+    "steps": 34
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "random",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "fixed",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": 60,
+    "viol": 0,
+    "rate": 0.8571421020123963,
+    "excursion": 0.0,
+    "D_final": 9.816514356941752e-07,
+    "steps": 104
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "fixed",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": 60,
+    "viol": 0,
+    "rate": 0.8571421020123963,
+    "excursion": 0.0,
+    "D_final": 9.816514356941752e-07,
+    "steps": 104
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "fixed",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "adversarial",
+   "attack": "polarize",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "adversarial",
+   "attack": "oscillating",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  },
+  {
+   "a": 5,
+   "tau": 1,
+   "delay": "adversarial",
+   "attack": "replay",
+   "expected": {
+    "t_conv": null,
+    "viol": 0,
+    "rate": null,
+    "excursion": 0.0,
+    "D_final": 10.0,
+    "steps": 5000
+   }
+  }
+ ],
+ "certification_seed0": {
+  "seed": 0,
+  "r5": true,
+  "r6": false,
+  "dmin": 5,
+  "dmax": 13,
+  "nedges": 91
+ },
+ "counterexample_graph": {
+  "n": 12,
+  "rs33": true,
+  "r4": true,
+  "r5": false,
+  "nedges": 51
+ }
+}
