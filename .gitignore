@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Experiment outputs (regenerable). The committed summary of the full
+# reproduction lives in results/paper/ and is kept.
+results/*
+!results/README.md
+!results/paper/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+# Runtime: none. rdc uses only the Python standard library (Python >= 3.11).
+# Development and test tools (versions used for the recorded validation run):
+pytest==9.2.0
+ruff==0.17.3
