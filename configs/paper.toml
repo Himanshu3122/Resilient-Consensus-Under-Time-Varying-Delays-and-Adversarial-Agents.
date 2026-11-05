@@ -1,0 +1,70 @@
+# Full experimental protocol of the paper (Sec. VI, Table II).
+# 600 grid + 320 ablation + 40 scalability + 36 counterexample + 10 trajectory runs,
+# plus exact certification of the ten N = 20 graphs.
+# Reference cost: about 4-5 minutes of wall time on a 14-thread laptop CPU.
+
+[meta]
+name = "paper"
+description = "Full protocol of the paper: N=20, F=2, tau in {0,2,5,10,20}, 3 schedules, 4 attacks, 10 seeds."
+
+[global]
+f = 2                 # adversaries; graphs are (2F+1)-robust
+n = 20                # agents in the main grid
+base_radius = 0.35    # connection radius 0.35*sqrt(reference_n/N)
+reference_n = 20
+tol = 1e-6            # stop when D(k) < tol
+eps = 1e-3            # convergence time T_eps = min{k : D(k) < eps}
+adv_hi = 20.0         # constant attack value / oscillating high value
+adv_lo = -10.0        # oscillating low value
+workers = 0           # 0 = all CPUs (override with RDC_WORKERS)
+
+[certification]
+enabled = true
+seeds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+[grid]
+enabled = true
+seeds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+taus = [0, 2, 5, 10, 20]
+schedules = ["random", "fixed", "adversarial"]
+attacks = ["constant", "oscillating", "replay", "polarize"]
+max_steps = 40000
+
+[ablation]
+enabled = true
+seeds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+f_hats = [0, 1, 2, 3]
+taus = [5]
+schedules = ["random", "adversarial"]
+attacks = ["constant", "oscillating", "replay", "polarize"]
+max_steps = 40000
+
+[scalability]
+enabled = true
+seeds = [0, 1, 2, 3, 4]
+ns = [20, 40, 80, 160]
+taus = [0, 5]
+schedules = ["adversarial"]
+attacks = ["replay"]
+max_steps = 40000
+
+[counterexample]
+enabled = true
+clique_size = 5       # a = 2F + 1
+taus = [0, 1, 2, 5]
+schedules = ["random", "fixed", "adversarial"]
+attacks = ["polarize", "oscillating", "replay"]
+max_steps = 5000
+delay_seed = 3
+initial_a = 10.0
+initial_b = 0.0
+check_robustness = true
+
+[trajectories]
+enabled = true
+seeds = [0]
+taus = [0, 2, 5, 10, 20]
+schedules = ["adversarial", "random"]
+attacks = ["replay"]
+max_steps = 20000
+points = 120

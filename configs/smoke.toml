@@ -1,0 +1,68 @@
+# Fast pipeline check (seconds). Exercises every run family with tiny budgets.
+# These results are NOT the paper's results and must not be reported as such.
+
+[meta]
+name = "smoke"
+description = "Pipeline smoke test: one seed, small tau, short step budgets."
+
+[global]
+f = 2
+n = 20
+base_radius = 0.35
+reference_n = 20
+tol = 1e-6
+eps = 1e-3
+adv_hi = 20.0
+adv_lo = -10.0
+workers = 2
+
+[certification]
+enabled = false        # exact certification of an N=20 graph takes ~5 s; see configs/paper.toml
+seeds = []
+
+[grid]
+enabled = true
+seeds = [0]
+taus = [0, 2]
+schedules = ["random", "fixed", "adversarial"]
+attacks = ["constant", "oscillating", "replay", "polarize"]
+max_steps = 3000
+
+[ablation]
+enabled = true
+seeds = [0]
+f_hats = [1, 2]
+taus = [2]
+schedules = ["adversarial"]
+attacks = ["constant"]
+max_steps = 500
+
+[scalability]
+enabled = true
+seeds = [0]
+ns = [20, 40]
+taus = [0]
+schedules = ["adversarial"]
+attacks = ["replay"]
+max_steps = 3000
+
+[counterexample]
+enabled = true
+clique_size = 5
+taus = [0, 1]
+schedules = ["random", "adversarial"]
+attacks = ["polarize", "replay"]
+max_steps = 300
+delay_seed = 3
+initial_a = 10.0
+initial_b = 0.0
+check_robustness = false   # (3,3)-robustness of G_2 enumerates 3^12 pairs (~seconds); enabled in paper.toml
+
+[trajectories]
+enabled = true
+seeds = [0]
+taus = [0]
+schedules = ["random"]
+attacks = ["replay"]
+max_steps = 2000
+points = 50
